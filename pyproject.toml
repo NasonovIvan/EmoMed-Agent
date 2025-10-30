@@ -1,0 +1,17 @@
+[project]
+name = "emomed-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=4.3.0",
+    "medisearch-client==0.3.17",
+    "numpy>=2.3.4",
+    "openai>=2.6.1",
+    "pillow==11.0.0",
+    "python-dotenv==1.0.1",
+    "requests>=2.32.5",
+    "sentence-transformers>=5.1.2",
+    "tavily-python>=0.7.12",
+]
